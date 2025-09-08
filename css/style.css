@@ -1,0 +1,12 @@
+/** Custom style */
+
+.memory-btn {
+    font-size: 3em;
+    border: 2px solid #888;
+    border-radius: 6px;
+    transition: box-shadow 0.2s;
+    box-shadow: 1px 2px 6px #ccc;
+}
+.memory-btn:disabled {
+    opacity: 0.7;
+}
