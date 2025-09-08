@@ -4,7 +4,7 @@ import { Container } from '../container.js';
 import { scrambleButtons } from '../movement.js';
 import * as messages from '../lang/messages/en/user.js';
 
-// Constants to prevent the usage of magic numbers in the code.
+// Constants to prevent the usage of magic
 const BTN_HEIGHT = 80;
 const BTN_WIDTH = 160;
 const BTN_GAP = 20;
