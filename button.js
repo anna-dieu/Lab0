@@ -13,15 +13,16 @@ export class GameButton {
 		const btn = document.createElement('button');
 		btn.textContent = this.number;
 		btn.style.backgroundColor = this.color;
-		btn.style.width = this.width;
-		btn.style.height = this.height;
+		btn.style.width = '220px';
+		btn.style.height = '120px';
+		btn.style.fontSize = '2.5em';
 		btn.style.position = 'absolute'; //allows the button to be attached anywhere
 		btn.disabled = true;
 		return btn;
 	}
 	setPosition(top, left) {
-		this.element.style.top = `${top}`; 
-		this.element.style.left = `${left}`;
+		this.element.style.top = `${top}px`; 
+		this.element.style.left = `${left}px`;
 	}
 	showNumber() {
 		this.element.textContent = this.number;
